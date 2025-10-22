@@ -2,7 +2,8 @@ package com.banking.creditcardapp.constants;
 
 import java.math.BigDecimal;
 
-public class ResponseMessages {
+public final class ResponseMessages {
+
 
     // Success messages
     public static final String APPLICATION_SUBMITTED = "Application submitted successfully";

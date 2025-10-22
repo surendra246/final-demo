@@ -70,7 +70,7 @@ public class CreditCardApplicationConsumer {
         }
     }
 
-    private void issueCreditCard(Customer customer) {
+    void issueCreditCard(Customer customer) {
         if (customer.getSalary().compareTo(BigDecimal.valueOf(25000)) <= 0) {
             logger.info(ResponseMessages.CARD_NOT_ISSUED, customer.getName());
             return;

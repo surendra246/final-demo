@@ -72,7 +72,7 @@ public class CreditCardServiceImpl implements CreditCardService {
                         .remarks("Application submitted")
                         .build()
         );
-
+        
         // Map response
         CreditCardApplicationResponse response = modelMapper.map(savedApplication, CreditCardApplicationResponse.class);
         response.setMessage(ResponseMessages.APPLICATION_SUBMITTED);
